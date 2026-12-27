@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Ilustración de producto AUREA">
+  <defs>
+    <linearGradient id="bg-cojin-mosaico" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E6E8EE"/>
+      <stop offset="1" stop-color="#DCDFE9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg-cojin-mosaico)"/>
+  <path d="M170 830 V430 A230 230 0 0 1 630 430 V830 Z" fill="#D2D7E4"/>
+  
+  <ellipse cx="400" cy="716" rx="160" ry="24" fill="#2A2119" opacity="0.10"/>
+  <g transform="rotate(-7 400 520)">
+    <defs><clipPath id="cut-cushion"><rect x="264" y="386" width="272" height="272" rx="56"/></clipPath></defs>
+    <rect x="264" y="386" width="272" height="272" rx="56" fill="#3E4C6B"/>
+    <g clip-path="url(#cut-cushion)">
+      <rect x="264" y="386" width="68" height="272" fill="#7383A6" opacity="0.45"/>
+      <rect x="400" y="386" width="68" height="272" fill="#7383A6" opacity="0.45"/>
+    </g>
+    <rect x="264" y="386" width="272" height="272" rx="56" fill="none" stroke="#2B3852" stroke-width="8" opacity="0.28"/>
+    <circle cx="264" cy="386" r="16" fill="#2B3852"/>
+    <circle cx="536" cy="386" r="16" fill="#2B3852"/>
+    <circle cx="264" cy="658" r="16" fill="#2B3852"/>
+    <circle cx="536" cy="658" r="16" fill="#2B3852"/>
+  </g>
+</svg>

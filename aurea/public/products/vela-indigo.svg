@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Ilustración de producto AUREA">
+  <defs>
+    <linearGradient id="bg-vela-indigo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E6E8EE"/>
+      <stop offset="1" stop-color="#DCDFE9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg-vela-indigo)"/>
+  <path d="M170 830 V430 A230 230 0 0 1 630 430 V830 Z" fill="#D2D7E4"/>
+  
+  <ellipse cx="400" cy="712" rx="130" ry="24" fill="#2A2119" opacity="0.10"/>
+  <rect x="314" y="442" width="172" height="252" rx="28" fill="#3E4C6B"/>
+  <rect x="314" y="548" width="172" height="58" fill="#2B3852" opacity="0.16"/>
+  <ellipse cx="400" cy="448" rx="86" ry="17" fill="#2B3852"/>
+  <ellipse cx="400" cy="446" rx="72" ry="12" fill="#7383A6"/>
+  <rect x="396" y="396" width="8" height="54" rx="4" fill="#2B3852"/>
+  <path d="M400 322 C 428 358 432 388 400 406 C 368 388 372 358 400 322 Z" fill="#E8A13C"/>
+  <path d="M400 344 C 412 362 414 378 400 388 C 386 378 388 362 400 344 Z" fill="#F6D08B"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Ilustración de producto AUREA">
+  <defs>
+    <linearGradient id="bg-jarron-duna" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4EFE5"/>
+      <stop offset="1" stop-color="#EDE5D5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg-jarron-duna)"/>
+  <path d="M170 830 V430 A230 230 0 0 1 630 430 V830 Z" fill="#E5DBC6"/>
+  
+  <ellipse cx="400" cy="748" rx="150" ry="24" fill="#2A2119" opacity="0.10"/>
+  <path d="M400 352 C 516 398 542 540 506 648 C 480 722 320 722 294 648 C 258 540 284 398 400 352 Z" fill="#D8C4A0"/>
+  <path d="M400 352 C 470 386 496 470 486 560 C 478 628 448 668 400 676 Z" fill="#B79E74" opacity="0.22"/>
+  <path d="M340 400 C 312 470 312 560 336 630" stroke="#EADCC0" stroke-width="22" stroke-linecap="round" fill="none" opacity="0.55"/>
+  <rect x="364" y="266" width="72" height="100" rx="16" fill="#D8C4A0"/>
+  <rect x="364" y="266" width="72" height="100" rx="16" fill="#B79E74" opacity="0.12"/>
+  <ellipse cx="400" cy="266" rx="54" ry="14" fill="#B79E74"/>
+  <ellipse cx="400" cy="264" rx="38" ry="8" fill="#EADCC0"/>
+</svg>

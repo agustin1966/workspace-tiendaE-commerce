@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Ilustración de producto AUREA">
+  <defs>
+    <linearGradient id="bg-cesta-raquel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2EBDF"/>
+      <stop offset="1" stop-color="#EBE0CE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg-cesta-raquel)"/>
+  <path d="M170 830 V430 A230 230 0 0 1 630 430 V830 Z" fill="#E3D5BE"/>
+  
+  <ellipse cx="400" cy="724" rx="150" ry="24" fill="#2A2119" opacity="0.10"/>
+  <path d="M332 442 C 332 320 468 320 468 442" stroke="#A5824E" stroke-width="20" fill="none" stroke-linecap="round"/>
+  <path d="M298 438 L 502 438 L 474 716 Q 471 736 450 736 L 350 736 Q 329 736 326 716 Z" fill="#C9A876"/>
+  <g stroke="#A5824E" stroke-width="7" opacity="0.22">
+    <path d="M303 486 H497"/><path d="M308 534 H492"/><path d="M314 582 H486"/><path d="M320 630 H480"/><path d="M326 678 H474"/>
+  </g>
+  <rect x="288" y="420" width="224" height="32" rx="16" fill="#A5824E"/>
+  <rect x="288" y="420" width="224" height="32" rx="16" fill="#E4CDA3" opacity="0.18"/>
+</svg>

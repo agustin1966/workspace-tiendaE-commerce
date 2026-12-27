@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Ilustración de producto AUREA">
+  <defs>
+    <linearGradient id="bg-manta-amanecer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0E3D6"/>
+      <stop offset="1" stop-color="#E9D9C6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg-manta-amanecer)"/>
+  <path d="M170 830 V430 A230 230 0 0 1 630 430 V830 Z" fill="#E2CDB4"/>
+  
+  <ellipse cx="400" cy="742" rx="190" ry="24" fill="#2A2119" opacity="0.10"/>
+  <rect x="238" y="560" width="324" height="150" rx="26" fill="#B4552D"/>
+  <rect x="252" y="470" width="296" height="150" rx="26" fill="#DE9568"/>
+  <rect x="266" y="384" width="268" height="150" rx="26" fill="#B4552D"/>
+  <g stroke="#8A3C1E" stroke-width="6" opacity="0.25">
+    <path d="M238 610 H562"/><path d="M252 520 H548"/><path d="M266 434 H534"/>
+  </g>
+  <g stroke="#8A3C1E" stroke-width="6" opacity="0.35" stroke-linecap="round">
+    <path d="M270 710 v26"/><path d="M300 710 v26"/><path d="M330 710 v26"/><path d="M470 710 v26"/><path d="M500 710 v26"/><path d="M530 710 v26"/>
+  </g>
+</svg>

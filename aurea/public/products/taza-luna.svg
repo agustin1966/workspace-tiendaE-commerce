@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Ilustración de producto AUREA">
+  <defs>
+    <linearGradient id="bg-taza-luna" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4EFE5"/>
+      <stop offset="1" stop-color="#EDE5D5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg-taza-luna)"/>
+  <path d="M170 830 V430 A230 230 0 0 1 630 430 V830 Z" fill="#E5DBC6"/>
+  
+  <ellipse cx="400" cy="700" rx="150" ry="24" fill="#2A2119" opacity="0.10"/>
+  <path d="M496 486 C 596 470 616 616 496 628" stroke="#B79E74" stroke-width="30" fill="none" stroke-linecap="round"/>
+  <rect x="286" y="432" width="214" height="252" rx="34" fill="#D8C4A0"/>
+  <rect x="286" y="540" width="214" height="46" fill="#B79E74" opacity="0.18"/>
+  <ellipse cx="393" cy="440" rx="107" ry="21" fill="#B79E74"/>
+  <ellipse cx="393" cy="438" rx="90" ry="15" fill="#EADCC0"/>
+</svg>

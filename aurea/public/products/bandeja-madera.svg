@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Ilustración de producto AUREA">
+  <defs>
+    <linearGradient id="bg-bandeja-madera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4EFE5"/>
+      <stop offset="1" stop-color="#EDE5D5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg-bandeja-madera)"/>
+  <path d="M170 830 V430 A230 230 0 0 1 630 430 V830 Z" fill="#E5DBC6"/>
+  
+  <ellipse cx="400" cy="700" rx="210" ry="24" fill="#2A2119" opacity="0.10"/>
+  <ellipse cx="400" cy="610" rx="196" ry="52" fill="#B79E74"/>
+  <rect x="228" y="512" width="344" height="140" rx="70" fill="#D8C4A0"/>
+  <rect x="252" y="532" width="296" height="100" rx="50" fill="#EADCC0" opacity="0.5"/>
+  <path d="M228 582 C 190 566 190 616 228 606" stroke="#B79E74" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M572 582 C 610 566 610 616 572 606" stroke="#B79E74" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <g stroke="#B79E74" stroke-width="5" opacity="0.18">
+    <path d="M270 556 H530"/><path d="M270 592 H530"/>
+  </g>
+</svg>

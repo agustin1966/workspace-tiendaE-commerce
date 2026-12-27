@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Ilustración de producto AUREA">
+  <defs>
+    <linearGradient id="bg-lampara-nordica" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2EBDF"/>
+      <stop offset="1" stop-color="#EBE0CE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg-lampara-nordica)"/>
+  <path d="M170 830 V430 A230 230 0 0 1 630 430 V830 Z" fill="#E3D5BE"/>
+  
+  <circle cx="400" cy="470" r="160" fill="#F3D9A6" opacity="0.45"/>
+  <ellipse cx="400" cy="712" rx="130" ry="24" fill="#2A2119" opacity="0.10"/>
+  <path d="M262 490 C 262 342 538 342 538 490 Z" fill="#C9A876"/>
+  <path d="M262 490 C 262 342 538 342 538 490 Z" fill="#A5824E" opacity="0.10"/>
+  <ellipse cx="400" cy="490" rx="138" ry="19" fill="#A5824E"/>
+  <rect x="387" y="490" width="26" height="182" rx="13" fill="#A5824E"/>
+  <ellipse cx="400" cy="688" rx="100" ry="22" fill="#A5824E"/>
+  <ellipse cx="400" cy="682" rx="100" ry="22" fill="#C9A876"/>
+  <ellipse cx="400" cy="680" rx="70" ry="14" fill="#E4CDA3" opacity="0.6"/>
+</svg>
