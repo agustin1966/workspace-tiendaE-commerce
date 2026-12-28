@@ -1,9 +1,10 @@
-import Database from "better-sqlite3";
 import fs from "node:fs";
 import path from "node:path";
+import { DatabaseSync, StatementSync } from "node:sqlite";
 import { productos } from "./seed-data";
 
-const DB_PATH = path.join(process.cwd(), "data", "aurea.db");
+const DB_DIR = process.env.DATA_DIR ?? path.join(process.cwd(), "data");
+const DB_PATH = path.join(DB_DIR, "aurea.db");
 
 const SCHEMA = `
 CREATE TABLE IF NOT EXISTS products (
@@ -61,9 +62,53 @@ CREATE TABLE IF NOT EXISTS newsletter (
 );
 `;
 
-function abrirDb() {
+/**
+ * Envoltorio sobre node:sqlite (Node 24) con la API que usa la app
+ * (prepare/exec/pragma/transaction), equivalente a better-sqlite3.
+ * Se usa node:sqlite en lugar de better-sqlite3 porque este último
+ * compila código nativo en la instalación, no portable al despliegue.
+ */
+class SqliteDb {
+  private raw: DatabaseSync;
+
+  constructor(filePath: string) {
+    this.raw = new DatabaseSync(filePath);
+  }
+
+  pragma(statement: string): void {
+    this.raw.exec(`PRAGMA ${statement}`);
+  }
+
+  exec(sql: string): void {
+    this.raw.exec(sql);
+  }
+
+  prepare(sql: string): StatementSync {
+    return this.raw.prepare(sql);
+  }
+
+  transaction<T extends (...args: never[]) => unknown>(fn: T): T {
+    return ((...args: never[]) => {
+      this.raw.exec("BEGIN IMMEDIATE");
+      try {
+        const result = fn(...args);
+        this.raw.exec("COMMIT");
+        return result;
+      } catch (err) {
+        try {
+          this.raw.exec("ROLLBACK");
+        } catch {
+          // ya no hay transacción activa
+        }
+        throw err;
+      }
+    }) as T;
+  }
+}
+
+function abrirDb(): SqliteDb {
   fs.mkdirSync(path.dirname(DB_PATH), { recursive: true });
-  const db = new Database(DB_PATH);
+  const db = new SqliteDb(DB_PATH);
   db.pragma("journal_mode = WAL");
   db.pragma("foreign_keys = ON");
   db.exec(SCHEMA);
@@ -73,7 +118,7 @@ function abrirDb() {
   return db;
 }
 
-function sembrar(db: Database.Database) {
+function sembrar(db: SqliteDb) {
   const insert = db.prepare(`
     INSERT INTO products
       (slug, nombre, categoria, precio, precio_anterior, descripcion, detalles,
@@ -99,6 +144,6 @@ function sembrar(db: Database.Database) {
   tx();
 }
 
-const globalForDb = globalThis as unknown as { __aureaDb?: Database.Database };
+const globalForDb = globalThis as unknown as { __aureaDb?: SqliteDb };
 export const db = globalForDb.__aureaDb ?? abrirDb();
 if (process.env.NODE_ENV !== "production") globalForDb.__aureaDb = db;
